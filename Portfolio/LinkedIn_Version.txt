@@ -1,0 +1,3 @@
+Excited to share my latest project: Customer Purchase Pattern Analysis for an E-Commerce Platform. 
+I used Python and Power BI to analyze 15k+ transactions, performed RFM segmentation, and built a predictive model to identify high-value customers. 
+Check out the dashboard and report in my portfolio. #DataAnalytics #PowerBI #Python

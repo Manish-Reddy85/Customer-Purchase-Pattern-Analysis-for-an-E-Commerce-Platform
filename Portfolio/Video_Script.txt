@@ -1,0 +1,4 @@
+Hi, I’m Pulasani Manish Reddy.
+This project analyzes customer purchase behavior to uncover top products, peak buying times, and valuable customer segments.
+Tools used: Python, Pandas, Matplotlib, Scikit-learn, Power BI.
+Find full report and dashboard in my portfolio.

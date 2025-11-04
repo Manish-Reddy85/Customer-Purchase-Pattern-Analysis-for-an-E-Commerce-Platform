@@ -1,0 +1,10 @@
+# Customer Purchase Pattern Analysis for an E-Commerce Platform
+
+This repository contains a complete data analytics project analyzing synthetic e-commerce transactions. Files included:
+- Cleaned dataset (ecommerce_sample_cleaned.csv)
+- RFM results (ecommerce_rfm.csv)
+- Reports (PDF & DOCX)
+- Visuals (plots)
+- Power BI Dashboard Guide
+
+Run the Jupyter notebook to reproduce analysis and charts. Requirements: pandas, matplotlib, scikit-learn, notebook.

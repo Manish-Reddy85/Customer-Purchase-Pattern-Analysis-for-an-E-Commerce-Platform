@@ -1,0 +1,8 @@
+Project: Customer Purchase Pattern Analysis for an E-Commerce Platform
+Author: Pulasani Manish Reddy
+Date: November 2025
+
+Summary:
+Analyzed 15,000+ synthetic e-commerce transactions to identify purchase patterns, top products, and customer segments using RFM analysis. Built dashboards in Power BI and a Random Forest model to predict customer repurchase probability.
+
+Tools: Python, Pandas, Matplotlib, Scikit-learn, Power BI
